@@ -1,0 +1,5 @@
+[
+  { "maxCaloriesPerSlice": 500, "mustBeVegetarian": false, "excludedIngredients": [], "excludedTools": [], "maxNumberOfToppings": 5, "minNumberOfToppings": 2 },
+  { "maxCaloriesPerSlice": 800, "mustBeVegetarian": true, "excludedIngredients": ["pepperoni"], "excludedTools": ["knife"], "maxNumberOfToppings": 4, "minNumberOfToppings": 1 },
+  { "maxCaloriesPerSlice": 1000, "mustBeVegetarian": false, "excludedIngredients": ["anchovies"], "excludedTools": [], "maxNumberOfToppings": 6, "minNumberOfToppings": 3 }
+]
